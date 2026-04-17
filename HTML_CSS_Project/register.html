@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER (added content) -->
+    <header>
+        <h1>Course Registration</h1>
+        <p>Register for courses</p>
+    </header>
+
+    <!-- NAV (same as yours) -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="register.html">Register</a>
+        <a href="task.html">Daily Tasks</a>
+    </nav>
+
+    <!-- MAIN CONTENT (ADDED THIS SECTION) -->
+    <div class="container">
+        <h2>Student Registration</h2>
+
+        <form>
+            <label>Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Password:</label>
+            <input type="password" placeholder="Enter password">
+
+
+             <label>Phone Number</label>
+        <input type="text" placeholder="Enter phone number">
+
+        <label>Gender</label>
+        <div class="gender">
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+
+        </div>
+
+        <label>Date of Birth</label>
+        <input type="date">
+
+        <label>Course</label>
+        <select>
+            <option>Select Course</option>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>B.Tech</option>
+        </select>
+
+        <label>Skills:</label>
+
+        <div class="skills">
+            <label><input type="checkbox" name="skills" value="Java"> Java</label>
+            <label><input type="checkbox" name="skills" value="HTML"> HTML</label>
+            <label><input type="checkbox" name="skills" value="CSS"> CSS</label>
+        </div>
+
+            <button type="submit">Register</button>
+        </form>
+    </div>
+
+    <!-- FOOTER (same as yours) -->
+    <footer>
+        <p>©️ Coders Arcade</p>
+    </footer>
+
+</body>
+</html>

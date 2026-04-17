@@ -1,0 +1,28 @@
+h1{
+    color: brown;
+}
+
+p{
+    color:rgb(245, 94, 7);
+    text-align: justify;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    outline-color: black;
+    border: 2px solid black;
+    border-style: dashed;
+    padding: 10px;
+    background-color: bisque;
+
+}
+
+nav{
+    background-color: black;
+}
+
+nav a{
+    text-align: center;
+    color: white;
+}
+
+.container{
+    background-color:rgb(171, 155, 185);
+}

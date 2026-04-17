@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>DOM Title</title>
+</head>
+<body>
+    <h1 id="heading">Hello Students</h1>
+   <script>
+    let element=document.getElementById("heading");
+    console.log(element);
+    
+    element.style.color="brown";
+    element.style.backgroundColor="pink";
+
+//without below manipulation it prints hello students  With that it prints welcome to Javascript
+
+    //DOM manipulation
+    element.innerHTML = "Welcome To JavaScript"
+    
+   </script> 
+</body>
+</html>
