@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title> Event listener handling </title>
+</head>
+<body>
+    <button id="btn">Click Me!</button>
+    <script>
+       let button=document.getElementById("btn");
+       button.addEventListener("click",function(){
+        // alert(" Button is clicked using add event listener");
+        console.log("First");
+       });
+
+       button.addEventListener("click",function(){
+        console.log("First");
+       });
+
+       button.addEventListener("click",function(){
+        console.log("Second");
+       });
+
+
+       button.addEventListener("mouseover",function(){
+        button.style.backgroundColor="Yellow";
+
+        setTimeout(() => {
+        button.style.backgroundColor = "Red";
+        }, 1000); // 0.5 second delay
+       });
+
+       button.addEventListener("mouseleave",function(){
+        button.style.backgroundColor="LightGreen";
+       });
+
+       // NOTE:
+        // addEventListener allows MULTIPLE handlers for the same event.
+        // All functions will EXECUTE in the order they are added.
+        // BUT only the LAST DOM change is visible (because execution is very fast).
+        // Example: Pink runs first, then Lavender overrides visually (both executed).
+        // To make each change visible separately, use setTimeout() to add delay between actions.
+    </script>
+</body>
+</html>

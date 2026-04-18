@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Form</title>
+</head>
+<body>
+    <form onsubmit="validate()">
+        <label>Name:</label>
+        <input type="text" id ="name" placeholder="Enter your name">
+        <br><br>
+        <label>Email:</label>
+        <input type="email" id="email" placeholder="Enter your email">
+         <br><br>
+        <label>Password:</label>
+        <input type="password" id="pwd" placeholder="Enter password">
+
+         <br><br>
+         <button type="submit">Submit</button>
+        
+    </form>
+    
+    <br><br>
+    <button type="button" onclick="toggleMode()" id="modeBtn">🌙 Dark Mode</button>
+        
+    <script>
+        function toggleMode() {
+            document.body.classList.toggle("dark-mode");
+
+            // create style dynamically (so no need to touch your CSS file)
+            if (!document.getElementById("darkStyle")) {
+                let style = document.createElement("style");
+                style.id = "darkStyle";
+                style.innerHTML = `
+                    .dark-mode {
+                        background-color: #121212;
+                        color: white;
+                    }
+                `;
+                document.head.appendChild(style);
+            }
+
+            // change button text
+            let btn = document.getElementById("modeBtn");
+            if (document.body.classList.contains("dark-mode")) {
+                btn.textContent = "☀️ Light Mode";
+            } else {
+                btn.textContent = "🌙 Dark Mode";
+            }
+        }
+        
+        function validate(){
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            let pass = document.getElementById("pwd").value;
+
+            let pattern = /^(?=.*[A-Z])(?=.*[a-z])(?=.*[@#!$%&])(?=.*\d).{8,}$/;
+
+            if(name=="" || email=="" || pass==""){
+                alert("All Fields are Required");
+                return false;
+            }
+
+            if(!pattern.test(pass)){
+                alert("Password must have:\n- 1 uppercase\n- 1 lowercase\n- 1 special char\n- 1 digit\n- min 8 chars");
+                return false;
+            }
+
+            alert("Form Submitted Successfully");
+            return true;
+        }
+</script>
+</body>
+</html>

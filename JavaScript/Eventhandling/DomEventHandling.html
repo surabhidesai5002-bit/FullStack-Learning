@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title> Dom Event Handling </title>
+</head>
+<body>
+    <button id="btn">Click Me!</button>
+    <script>
+       let button = document.getElementById("btn");
+
+       // CLICK event (only ONE allowed)
+       button.onclick = function() {
+            console.log("First");
+            console.log("Second");
+       }
+
+       // MOUSEOVER (only last one works)
+       button.onmouseover = function() {
+            button.style.backgroundColor = "Lavender";
+       }
+
+       // MOUSELEAVE
+       button.onmouseleave = function() {
+            button.style.backgroundColor = "LightGreen";
+       }
+
+       // NOTE:
+        // DOM event handling (onclick, onmouseover) allows ONLY ONE handler.
+        // If you assign again, the previous function is OVERRIDDEN.
+        // So only the LAST assigned function will execute.
+
+    </script>
+</body>
+</html>
